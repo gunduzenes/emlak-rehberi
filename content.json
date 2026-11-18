@@ -1,6 +1,6 @@
 {
- "version": 7,
- "updatedAt": "10.11.2026",
+ "version": 8,
+ "updatedAt": "18.11.2026",
  "disclaimer": "Emlak Rehberi, taşınmaz alım satımı, kiralama, kat mülkiyeti ve kentsel dönüşüm konularında genel bilgi sunan bağımsız bir rehber uygulamasıdır. Uygulamadaki bilgiler hukuki danışmanlık, hukuki görüş, vergi veya yatırım danışmanlığı değildir ve avukat–müvekkil ilişkisi kurmaz. Hukuki içerik yürürlükteki mevzuattan derlenmiştir; mevzuat ve idari uygulamalar değişebilir. Piyasa verileri TCMB, TÜİK ve ilgili kamu kurumlarının yayımladığı resmî istatistiklerden kaynak gösterilerek alınmıştır; kurumlar verilerin doğruluğu konusunda taahhüt vermez. Hesaplayıcılar tahmini sonuç verir; kesin tutarlar tapu müdürlüğü, vergi dairesi, banka veya ilgili idarece belirlenir. Uygulamanın kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz. Somut durumunuz için bir avukata ve ilgili uzmana danışınız. Kurucu: Av. Enes Gündüz. © 2026 Av. Enes Gündüz, tüm hakları saklıdır.",
  "scopeNote": "İlk sürüm İstanbul odaklıdır; diğer iller sonraki güncellemelerle eklenecektir.",
  "categories": [
@@ -1564,16 +1564,16 @@
   }
  ],
  "market": {
-  "asOf": "Eylül 2026",
+  "asOf": "Ekim 2026",
   "note": "Göstergeler her ay TCMB ve TÜİK bültenlerinden güncellenir. Her kartta kaynak ve dönem yazar.",
   "indicators": [
    {
     "id": "kfe-ist",
     "scope": "istanbul",
     "title": "Konut fiyat endeksi",
-    "value": "%26,8",
-    "detail": "Yıllık artış · endeks 230,8 · aylık %2,0",
-    "period": "Eylül 2026",
+    "value": "%24,8",
+    "detail": "Yıllık artış · endeks 233,1 · aylık %1,1",
+    "period": "Ekim 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1582,9 +1582,9 @@
     "id": "ykke-ist",
     "scope": "istanbul",
     "title": "Yeni kiracı kira endeksi",
-    "value": "%3,5",
-    "detail": "Aylık artış (İstanbul) · yıllık %35,5",
-    "period": "Eylül 2026",
+    "value": "−%0,5",
+    "detail": "Aylık artış (İstanbul) · yıllık %31,0",
+    "period": "Ekim 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1615,9 +1615,9 @@
     "id": "kfe-tr",
     "scope": "turkiye",
     "title": "Konut fiyat endeksi",
-    "value": "%22,3",
-    "detail": "Yıllık artış · endeks 239,4 · aylık %1,2",
-    "period": "Eylül 2026",
+    "value": "%21,1",
+    "detail": "Yıllık artış · endeks 240,9 · aylık %0,7",
+    "period": "Ekim 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1626,9 +1626,9 @@
     "id": "ykke-tr",
     "scope": "turkiye",
     "title": "Yeni kiracı kira endeksi",
-    "value": "%26,6",
-    "detail": "Yıllık artış · aylık %2,1",
-    "period": "Eylül 2026",
+    "value": "%24,5",
+    "detail": "Yıllık artış · aylık %0,1",
+    "period": "Ekim 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -2095,7 +2095,11 @@
      },
      {
       "period": "2026-09",
-      "value": 230.85
+      "value": 230.51
+     },
+     {
+      "period": "2026-10",
+      "value": 233.13
      }
     ]
    },
@@ -2526,7 +2530,11 @@
      },
      {
       "period": "2026-09",
-      "value": 239.38
+      "value": 239.18
+     },
+     {
+      "period": "2026-10",
+      "value": 240.93
      }
     ]
    },
@@ -2957,7 +2965,11 @@
      },
      {
       "period": "2026-09",
-      "value": 336.53
+      "value": 336.72
+     },
+     {
+      "period": "2026-10",
+      "value": 334.98
      }
     ]
    },
@@ -3388,7 +3400,11 @@
      },
      {
       "period": "2026-09",
-      "value": 342.91
+      "value": 343.06
+     },
+     {
+      "period": "2026-10",
+      "value": 343.47
      }
     ]
    },
@@ -3820,6 +3836,10 @@
      {
       "period": "2026-09",
       "value": 22212.0
+     },
+     {
+      "period": "2026-10",
+      "value": 22753.0
      }
     ]
    },
@@ -4251,6 +4271,10 @@
      {
       "period": "2026-09",
       "value": 142390.0
+     },
+     {
+      "period": "2026-10",
+      "value": 131072.0
      }
     ]
    }
