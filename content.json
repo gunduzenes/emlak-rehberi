@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updatedAt": "18.11.2026",
+ "version": 9,
+ "updatedAt": "18.12.2026",
  "disclaimer": "Emlak Rehberi, taşınmaz alım satımı, kiralama, kat mülkiyeti ve kentsel dönüşüm konularında genel bilgi sunan bağımsız bir rehber uygulamasıdır. Uygulamadaki bilgiler hukuki danışmanlık, hukuki görüş, vergi veya yatırım danışmanlığı değildir ve avukat–müvekkil ilişkisi kurmaz. Hukuki içerik yürürlükteki mevzuattan derlenmiştir; mevzuat ve idari uygulamalar değişebilir. Piyasa verileri TCMB, TÜİK ve ilgili kamu kurumlarının yayımladığı resmî istatistiklerden kaynak gösterilerek alınmıştır; kurumlar verilerin doğruluğu konusunda taahhüt vermez. Hesaplayıcılar tahmini sonuç verir; kesin tutarlar tapu müdürlüğü, vergi dairesi, banka veya ilgili idarece belirlenir. Uygulamanın kullanımından doğabilecek zararlardan geliştirici sorumlu tutulamaz. Somut durumunuz için bir avukata ve ilgili uzmana danışınız. Kurucu: Av. Enes Gündüz. © 2026 Av. Enes Gündüz, tüm hakları saklıdır.",
  "scopeNote": "İlk sürüm İstanbul odaklıdır; diğer iller sonraki güncellemelerle eklenecektir.",
  "categories": [
@@ -1564,16 +1564,16 @@
   }
  ],
  "market": {
-  "asOf": "Ekim 2026",
+  "asOf": "Kasım 2026",
   "note": "Göstergeler her ay TCMB ve TÜİK bültenlerinden güncellenir. Her kartta kaynak ve dönem yazar.",
   "indicators": [
    {
     "id": "kfe-ist",
     "scope": "istanbul",
     "title": "Konut fiyat endeksi",
-    "value": "%24,8",
-    "detail": "Yıllık artış · endeks 233,1 · aylık %1,1",
-    "period": "Ekim 2026",
+    "value": "%24,3",
+    "detail": "Yıllık artış · endeks 237,7 · aylık %2,0",
+    "period": "Kasım 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1582,9 +1582,9 @@
     "id": "ykke-ist",
     "scope": "istanbul",
     "title": "Yeni kiracı kira endeksi",
-    "value": "−%0,5",
-    "detail": "Aylık artış (İstanbul) · yıllık %31,0",
-    "period": "Ekim 2026",
+    "value": "%3,7",
+    "detail": "Aylık artış (İstanbul) · yıllık %33,5",
+    "period": "Kasım 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1615,9 +1615,9 @@
     "id": "kfe-tr",
     "scope": "turkiye",
     "title": "Konut fiyat endeksi",
-    "value": "%21,1",
-    "detail": "Yıllık artış · endeks 240,9 · aylık %0,7",
-    "period": "Ekim 2026",
+    "value": "%19,5",
+    "detail": "Yıllık artış · endeks 243,9 · aylık %1,3",
+    "period": "Kasım 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -1626,9 +1626,9 @@
     "id": "ykke-tr",
     "scope": "turkiye",
     "title": "Yeni kiracı kira endeksi",
-    "value": "%24,5",
-    "detail": "Yıllık artış · aylık %0,1",
-    "period": "Ekim 2026",
+    "value": "%24,9",
+    "detail": "Yıllık artış · aylık %2,2",
+    "period": "Kasım 2026",
     "source": "TCMB",
     "sourceUrl": "https://evds3.tcmb.gov.tr",
     "free": true
@@ -2099,7 +2099,11 @@
      },
      {
       "period": "2026-10",
-      "value": 233.13
+      "value": 232.98
+     },
+     {
+      "period": "2026-11",
+      "value": 237.72
      }
     ]
    },
@@ -2534,7 +2538,11 @@
      },
      {
       "period": "2026-10",
-      "value": 240.93
+      "value": 240.7
+     },
+     {
+      "period": "2026-11",
+      "value": 243.92
      }
     ]
    },
@@ -2969,7 +2977,11 @@
      },
      {
       "period": "2026-10",
-      "value": 334.98
+      "value": 334.89
+     },
+     {
+      "period": "2026-11",
+      "value": 347.33
      }
     ]
    },
@@ -3404,7 +3416,11 @@
      },
      {
       "period": "2026-10",
-      "value": 343.47
+      "value": 343.28
+     },
+     {
+      "period": "2026-11",
+      "value": 350.68
      }
     ]
    },
@@ -3840,6 +3856,10 @@
      {
       "period": "2026-10",
       "value": 22753.0
+     },
+     {
+      "period": "2026-11",
+      "value": 23931.0
      }
     ]
    },
@@ -4275,6 +4295,10 @@
      {
       "period": "2026-10",
       "value": 131072.0
+     },
+     {
+      "period": "2026-11",
+      "value": 130167.0
      }
     ]
    }
